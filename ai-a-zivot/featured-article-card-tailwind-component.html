@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Featured HUD Article Card</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hud-polygon {
+      clip-path: polygon(0 42px, 42px 0, calc(100% - 72px) 0, 100% 72px, 100% calc(100% - 46px), calc(100% - 46px) 100%, 52px 100%, 0 calc(100% - 52px));
+    }
+    .hud-polygon-inner {
+      clip-path: polygon(0 41px, 41px 0, calc(100% - 71px) 0, 100% 71px, 100% calc(100% - 45px), calc(100% - 45px) 100%, 51px 100%, 0 calc(100% - 51px));
+    }
+    .hud-image-cut {
+      clip-path: polygon(0 28px, 28px 0, calc(100% - 42px) 0, 100% 42px, 100% 100%, 0 100%);
+    }
+    .hud-badge-cut {
+      clip-path: polygon(0 8px, 8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-950 p-8 text-white">
+  <article class="hud-polygon relative isolate max-w-[760px] bg-gradient-to-br from-cyan-300/90 via-indigo-500/60 to-fuchsia-400/70 p-px shadow-[0_24px_70px_rgba(0,0,0,.42),0_0_42px_rgba(82,202,255,.16),0_0_76px_rgba(151,90,255,.10)]">
+    <span class="pointer-events-none absolute left-0 top-[78px] z-40 h-[92px] w-7 bg-[linear-gradient(180deg,rgba(91,224,255,.75),transparent_70%)] bg-[length:1px_100%] bg-left bg-no-repeat"></span>
+    <span class="pointer-events-none absolute right-0 bottom-[94px] z-40 h-[118px] w-8 bg-[linear-gradient(180deg,transparent,rgba(188,100,255,.65)_30%,transparent)] bg-[length:1px_100%] bg-right bg-no-repeat"></span>
+    <span class="pointer-events-none absolute left-11 right-11 bottom-[18px] z-40 h-px bg-gradient-to-r from-fuchsia-400/65 via-transparent to-cyan-300/55"></span>
+
+    <div class="hud-polygon-inner relative min-h-[518px] overflow-hidden bg-[radial-gradient(circle_at_21%_10%,rgba(82,212,255,.15),transparent_28%),radial-gradient(circle_at_84%_78%,rgba(167,97,255,.15),transparent_26%),linear-gradient(180deg,rgba(4,11,25,.96),rgba(5,10,20,.92))] p-[18px]">
+      <div class="pointer-events-none absolute inset-0 z-10 bg-[linear-gradient(rgba(112,180,255,.055)_1px,transparent_1px),linear-gradient(90deg,rgba(112,180,255,.045)_1px,transparent_1px),linear-gradient(115deg,transparent_0%,rgba(99,226,255,.08)_31%,transparent_47%,rgba(170,94,255,.07)_72%,transparent_100%)] bg-[size:24px_24px,24px_24px,100%_100%]"></div>
+
+      <div class="absolute left-[18px] right-[18px] top-[18px] z-30 flex justify-between gap-3">
+        <span class="hud-badge-cut inline-flex min-h-8 items-center border border-cyan-300/25 bg-gradient-to-r from-indigo-500/30 to-cyan-300/15 px-3 text-[.72rem] font-black uppercase tracking-[.16em] text-sky-100">Hlavní téma</span>
+        <span class="hud-badge-cut inline-flex min-h-8 items-center border border-fuchsia-300/20 bg-gradient-to-r from-slate-950/75 to-violet-950/55 px-3 text-[.72rem] font-black uppercase tracking-[.16em] text-slate-300">12 min</span>
+      </div>
+
+      <div class="hud-image-cut relative z-20 h-[268px] overflow-hidden border border-cyan-300/20 bg-slate-950 shadow-[inset_0_0_0_1px_rgba(255,255,255,.04),0_18px_44px_rgba(0,0,0,.28)]">
+        <img src="featured-ai-human-touch.png" alt="Robotická ruka otevírá digitální rozhraní umělé inteligence" class="h-full w-full scale-[1.02] object-cover object-[58%_center] brightness-[.92] contrast-[1.04] saturate-[1.08]" />
+        <div class="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(2,6,14,.05),rgba(2,6,14,.08)_42%,rgba(2,6,14,.82)_100%),linear-gradient(90deg,rgba(2,6,14,.52),rgba(2,6,14,.05)_42%,rgba(2,6,14,.15)_76%,rgba(2,6,14,.68))]"></div>
+        <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-cyan-300/50 via-transparent to-fuchsia-300/45"></div>
+        <div class="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-fuchsia-300/50 via-transparent to-cyan-300/40"></div>
+      </div>
+
+      <div class="relative z-20 px-[22px] pt-6">
+        <h2 class="max-w-[10.8ch] text-[clamp(2.2rem,4vw,3.65rem)] font-black leading-[.98] tracking-[-.065em] text-white">Člověk a algoritmus: nová symbióza</h2>
+        <p class="mt-4 max-w-[92%] text-[1.02rem] leading-[1.48] tracking-[-.02em] text-slate-400">Jak se učíme spolupracovat s inteligentními systémy a vytváříme prostředí, kde technologie rozšiřuje lidský potenciál.</p>
+      </div>
+
+      <div class="relative z-20 mx-[22px] mt-6 flex items-center justify-between gap-4 border-t border-sky-300/15 pt-4 text-[.78rem] font-black uppercase tracking-[.16em] text-sky-300">
+        <span>12 min čtení · AI a společnost</span>
+        <a href="#" class="hud-badge-cut inline-flex min-h-[38px] items-center gap-2 border border-cyan-300/25 bg-gradient-to-r from-blue-900/70 via-cyan-400/25 to-violet-500/35 px-4 text-sky-50 transition hover:-translate-y-px">Přečíst článek <span>→</span></a>
+      </div>
+    </div>
+  </article>
+</body>
+</html>
